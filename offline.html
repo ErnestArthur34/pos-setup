@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>DANEST POS</title>
+<style>
+html,body{height:100%;margin:0}
+body{display:grid;place-items:center;font-family:Segoe UI,system-ui,sans-serif;color:#e8edf8;background:radial-gradient(800px 480px at 12% 0%,rgba(14,165,164,.45),transparent 60%),radial-gradient(800px 480px at 100% 10%,rgba(124,58,237,.45),transparent 60%),#0b1330}
+.c{max-width:430px;text-align:center;padding:34px;border-radius:24px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}
+h1{margin:0 0 8px;font-size:24px}p{color:#aab6d0;line-height:1.5}
+button{margin-top:10px;padding:12px 26px;border:0;border-radius:12px;font-size:15px;font-weight:600;color:#fff;cursor:pointer;background:linear-gradient(115deg,#0ea5a4,#2563eb,#7c3aed)}
+</style></head><body><div class="c"><h1>No internet connection</h1>
+<p>DANEST POS needs to connect once. Check your internet or Wi-Fi. This page reconnects by itself as soon as the internet is back.</p>
+<button onclick="go()">Try again</button></div>
+<script>
+const URL_='https://ernestarthur34.github.io/bigben/';
+function go(){location.href=URL_}
+setInterval(()=>{const i=new Image();i.onload=go;i.src=URL_+'pos-icon-48.png?'+Date.now()},5000);
+</script></body></html>
